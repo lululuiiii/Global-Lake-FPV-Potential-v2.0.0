@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark data, please cite it as below."
+title: "Global-Lake-FPV-Potential: Empirical Spatial Screening and Coupled Thermodynamic-Electrical Modeling for Global Lake Floating Photovoltaics (2025 Baseline)"
+version: 2.0.0
+doi: 10.5281/zenodo.24638158
+date-released: 2026-12-08
+url: "https://github.com/lululuiiii/Global-Lake-FPV-Potential"
+license: MIT
+authors:
+  - family-names: Ba
+    given-names: Xuanlu
+    affiliation: "China University of Geosciences, Wuhan, China"
+  - family-names: Qin
+    given-names: Wenmin
+    affiliation: "China University of Geosciences, Wuhan, China"
+    email: qinwenmin@cug.edu.cn
+  - family-names: Wang
+    given-names: Lunche
+    affiliation: "China University of Geosciences, Wuhan, China"
+    email: wang@cug.edu.cn

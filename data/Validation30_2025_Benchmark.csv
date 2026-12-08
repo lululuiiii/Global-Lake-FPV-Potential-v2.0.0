@@ -1,0 +1,31 @@
+Site,Koppen_Group,Koppen_Subtype,Latitude,Longitude,Installed_MW,Reported_GWh,Simulated_2025_GWh,Abs_RE_Pct,Signed_RE_Pct
+"Fuyang Base, Anhui, China",C,Cfa,32.8094,116.2456,650.00,710.00,848.98,19.57,19.57
+"Huainan Subsidence, Anhui, China",C,Cfa,32.7800,116.8200,150.00,180.00,198.64,10.36,10.36
+"Dezhou Reservoir, Shandong, China",D,Dwa,37.4333,116.2500,320.00,550.00,463.73,15.68,-15.68
+"Liaocheng Reservoir, Shandong, China",D,Dwa,36.4894,115.7877,202.00,220.00,291.04,32.29,32.29
+"Yiyang Beigang, Hunan, China",C,Cfa,28.9298,112.6960,100.00,125.00,130.95,4.76,4.76
+"Cirata Reservoir, Indonesia",A,Af,-6.6954,107.3334,192.00,279.90,250.44,10.53,-10.53
+"Sirindhorn Reservoir, Thailand",A,Aw,15.1997,105.4437,58.50,87.89,82.15,6.53,-6.53
+"Da Mi Reservoir, Vietnam",A,Am,11.2530,107.8460,47.50,74.18,63.21,14.78,-14.78
+"Yamakura Reservoir, Japan",C,Cfa,35.6100,140.1181,13.70,16.17,18.26,12.92,12.92
+"Hapcheon Lake, South Korea",D,Dwa,35.5780,128.0390,4.15,5.33,5.95,11.65,11.65
+"Mudasarlova Reservoir, India",A,Aw,17.7653,83.2946,2.00,3.11,2.77,10.92,-10.92
+"Alqueva Reservoir, Portugal",C,Csa,38.1995,-7.4977,5.00,7.50,7.56,0.84,0.84
+"Alto Rabagao Reservoir, Portugal",C,Csb,41.7395,-7.8576,0.20,0.30,0.26,11.99,-11.99
+"Sobradinho Reservoir, Brazil",B,BSh,-9.4303,-40.8269,1.00,1.75,1.85,5.66,5.66
+"O'MEGA 1 Quarry Lake, France",C,Csa,44.1537,4.7271,17.00,24.00,23.40,2.51,-2.51
+"Silbersee III, Germany",C,Cfb,51.7974,7.2417,3.00,3.00,3.39,12.95,12.95
+"Banja Reservoir, Albania",C,Cfb,40.9640,20.0680,2.00,2.60,2.79,7.31,7.31
+"Banasura Sagar Reservoir, India",A,Am,11.6700,75.9600,0.75,0.75,1.06,41.83,41.83
+"Maiwaldsee Floating PV, Germany",C,Cfb,48.6450,7.9860,0.85,0.85,1.04,22.76,22.76
+"Tengeh Reservoir, Singapore",A,Af,1.3493,103.6395,60.00,77.30,60.42,21.84,-21.84
+"Lingewaard, Netherlands",C,Cfb,51.9263,5.9026,1.80,1.80,2.05,13.70,13.70
+"Hesbaye Frost, Belgium",C,Cfb,50.6704,5.1792,0.98,0.98,1.14,16.74,16.74
+"Ramagundam Floating Solar, India",A,Aw,18.7381,79.4634,100.00,195.20,149.38,23.47,-23.47
+"Kayamkulam Floating Solar, India",A,Am,9.2389,76.4303,105.00,203.07,131.65,35.17,-35.17
+"Simhadri Floating Solar, India",A,Aw,17.5903,83.1152,25.00,39.35,33.37,15.19,-15.19
+"Grafenworth Floating Solar, Austria",C,Cfb,48.4115,15.7977,24.50,26.70,30.60,14.59,14.59
+"Sayreville Pond, New Jersey, USA",C,Cfa,40.4370,-74.3358,4.40,6.00,5.80,3.39,-3.39
+"Peyssies Floating Solar, France",C,Cfb,43.3292,1.1718,6.25,6.25,8.15,30.38,30.38
+"Xareu Reservoir, Brazil",A,Aw,-3.8652,-32.4296,0.63,1.08,1.10,1.67,1.67
+"UFF Araucaria (Billings), Brazil",C,Cfa,-23.7025,-46.6792,7.00,10.00,11.06,10.56,10.56
